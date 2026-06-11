@@ -1,0 +1,6 @@
+{
+  "name": "Daily Life OS",
+  "description": "A powerful local productivity operating system for tracking tasks, daily habits, logging notes, and monitoring goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
